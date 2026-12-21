@@ -69,4 +69,17 @@
 <p class="disclosure">広告・PRについて：このページにはアフィリエイト広告が含まれます。広告リンク経由で成果が発生した場合、NEXUSが報酬を受け取ることがあります。掲載情報は確認時点のもので、価格・機能・条件は変更される場合があります。申込み・購入前に必ず公式サイトで最新情報をご確認ください。NEXUSは商品提供元ではなく、実機利用・独自検証を行ったとの意味ではありません。収益や効果を保証するものではありません。</p>
 </main>
 <footer><div class="wrap"><a href="https://bakachinx53-max.github.io/my-homepage/">NEXUSトップ</a><a href="https://bakachinx53-max.github.io/my-homepage/#privacy">運営・プライバシー</a><a href="https://bakachinx53-max.github.io/my-homepage/#contact">お問い合わせ</a><p>© 2026 NEXUS</p></div></footer>
+
+<script>
+document.addEventListener('click',function(e){
+  const a=e.target.closest('a[href*="px.a8.net/svt/ejp"]');
+  if(a&&typeof gtag==='function'){
+    gtag('event','affiliate_click',{
+      affiliate:'plaud',
+      link_url:a.href,
+      page_location:location.href
+    });
+  }
+});
+</script>
 </body></html>
